@@ -1,0 +1,35 @@
+name: 站点反馈 / Site issue
+description: 反馈误标、漏标或未记录 / Report incorrect marks or missing visits
+body:
+  - type: markdown
+    attributes:
+      value: |
+        此反馈公开。不要上传访问记录、备份或完整诊断报告。请删去链接中的私人路径、查询参数、账号和令牌，不要提供 WebDAV 地址或凭据。
+        This issue is public. Do not upload browsing records, backups or full diagnostic reports. Remove private paths, query parameters, account details and tokens. Do not share WebDAV URLs or credentials.
+  - type: input
+    id: version
+    attributes:
+      label: 链迹版本 / Lianji version
+      description: 可在管理页的链迹图标旁查看。 / Find it next to the Lianji icon in the Manager.
+      placeholder: 1.0.1
+    validations:
+      required: true
+  - type: input
+    id: site
+    attributes:
+      label: 网站域名（可选） / Website domain (optional)
+      placeholder: example.com
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤、预期和实际结果 / Steps, expected and actual results
+      description: “检查链接”的状态结论或判定原因可选，只摘录脱敏后的文字。 / Optionally include the redacted status or reason from Inspect Link.
+    validations:
+      required: true
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: 公开前检查 / Check before posting
+      options:
+        - label: 我已移除敏感信息。 / I have removed sensitive information.
+          required: true
