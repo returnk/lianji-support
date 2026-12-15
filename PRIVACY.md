@@ -28,7 +28,7 @@
 
 管理页提供查看、清理和导出访问历史、管理视觉忽略以及清除 WebDAV 配置的入口。导出的本地文件包含你选择的数据，由你决定保存和分享位置。「设置与诊断」保留最近 150 条同步或读写诊断事件，过滤网址、页面标题和凭据。复制诊断报告由你主动触发。
 
-## 浏览器权限
+## 浏览器权限与有限使用声明（Chrome Web Store Limited Use）
 
 | 权限 | 用途 |
 | --- | --- |
@@ -38,6 +38,10 @@
 | `alarms` | 在备份提醒、临时文件清理或已配置的同步到期时唤醒后台。 |
 | `history`（可选） | 经用户授权只读近期本机访问记录，用于手动导入（绝不修改浏览器历史）。导入流程结束立即释放权限。 |
 | HTTP 和 HTTPS 网站访问 | 在网页中运行负责点击记录和标记的脚本，并连接用户自行配置的 WebDAV 服务。 |
+
+本扩展对通过浏览器扩展权限获取的用户数据的使用与传输，严格遵守 [Chrome Web Store 用户数据政策](https://developer.chrome.com/docs/webstore/program-policies/user-data-faq)（包括有限使用 / Limited Use 要求）：数据仅用于实现「记录并标记已访问链接」这一核心功能，不向第三方出售或用于广告、个性化推荐或信用评估。
+
+The use and transfer of information received from browser extension APIs strictly adheres to the [Chrome Web Store User Data Policy](https://developer.chrome.com/docs/webstore/program-policies/user-data-faq), including the Limited Use requirements.
 
 ## 反馈
 
