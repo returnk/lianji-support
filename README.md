@@ -4,9 +4,9 @@
 
 ## 中文
 
-链迹是 Edge 的已访问链接标记扩展，界面为简体中文。本仓库用于反馈与查看隐私政策。
+链迹是适用于 Chrome 与 Edge 的已访问链接标记扩展，界面为简体中文。本仓库用于反馈与查看隐私政策。
 
-- [安装链迹（Edge 加载项）](https://microsoftedge.microsoft.com/addons/detail/fonaliennbmjmbhafmhpgembpcflbfeo)
+- [安装链迹（Edge 加载项）](https://microsoftedge.microsoft.com/addons/detail/fonaliennbmjmbhafmhpgembpcflbfeo)（Chrome 应用商店同步上架中）
 - [阅读隐私政策](PRIVACY.md)
 - [反馈误标、漏标或网站未记录](https://github.com/returnk/lianji-support/issues/new/choose)
 
@@ -16,9 +16,9 @@
 
 ## English
 
-Lianji marks visited links in Edge. The extension interface is in Simplified Chinese. This repository is for support and the privacy policy.
+Lianji marks visited links in Chrome and Edge. The extension interface is in Simplified Chinese. This repository is for support and the privacy policy.
 
-- [Install Lianji from Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/fonaliennbmjmbhafmhpgembpcflbfeo)
+- [Install Lianji from Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/fonaliennbmjmbhafmhpgembpcflbfeo) (Chrome Web Store listing pending review)
 - [Read the privacy policy (Chinese)](PRIVACY.md)
 - [Report a missing or incorrect visit mark](https://github.com/returnk/lianji-support/issues/new/choose)
 
