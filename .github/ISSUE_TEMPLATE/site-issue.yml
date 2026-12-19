@@ -4,16 +4,19 @@ body:
   - type: markdown
     attributes:
       value: |
-        此反馈公开。不要上传访问记录、备份或完整诊断报告。请删去链接中的私人路径、查询参数、账号和令牌，不要提供 WebDAV 地址或凭据。
-        This issue is public. Do not upload browsing records, backups or full diagnostic reports. Remove private paths, query parameters, account details and tokens. Do not share WebDAV URLs or credentials.
+        GitHub 反馈公开可见。请勿上传访问记录、备份或完整诊断报告。请从文字和截图中移除私人网址、页面标题、查询参数、账号、密码、令牌及 WebDAV 地址。
+        GitHub issues are public. Never upload browsing records, backups or full diagnostic reports. Remove private URLs, page titles, query strings, account details, passwords, tokens and WebDAV addresses from text and screenshots.
   - type: input
     id: version
     attributes:
-      label: 链迹版本 / Lianji version
-      description: 可在管理页的链迹图标旁查看。 / Find it next to the Lianji icon in the Manager.
-      placeholder: 1.0.1
+      label: 链迹版本 / LinkTrace version
+      description: 可在管理页的链迹图标旁查看。 / Find it next to the LinkTrace icon in the Manager.
     validations:
       required: true
+  - type: input
+    id: browser
+    attributes:
+      label: 浏览器及版本 / Browser and version
   - type: input
     id: site
     attributes:
@@ -23,7 +26,7 @@ body:
     id: steps
     attributes:
       label: 复现步骤、预期和实际结果 / Steps, expected and actual results
-      description: “检查链接”的状态结论或判定原因可选，只摘录脱敏后的文字。 / Optionally include the redacted status or reason from Inspect Link.
+      description: “检查链接”的状态结论或判定原因可选，只摘录脱敏后的文字。 / Optionally include the redacted status or reason from Inspect link.
     validations:
       required: true
   - type: checkboxes

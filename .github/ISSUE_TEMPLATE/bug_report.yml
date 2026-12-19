@@ -1,0 +1,60 @@
+name: 报 Bug / Report a bug
+description: 反馈链迹使用问题 / Report a problem with LinkTrace
+body:
+  - type: markdown
+    attributes:
+      value: |
+        GitHub 反馈公开可见。请勿上传访问记录、备份或完整诊断报告。请从文字和截图中移除私人网址、页面标题、查询参数、账号、密码、令牌及 WebDAV 地址。
+        GitHub issues are public. Never upload browsing records, backups or full diagnostic reports. Remove private URLs, page titles, query strings, account details, passwords, tokens and WebDAV addresses from text and screenshots.
+  - type: input
+    id: summary
+    attributes:
+      label: 问题概述 / Summary
+    validations:
+      required: true
+  - type: input
+    id: browser
+    attributes:
+      label: 浏览器及版本 / Browser and version
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: 链迹版本 / LinkTrace version
+      description: 在管理页图标旁查看。 / Look next to the icon in the manager.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤 / Steps to reproduce
+    validations:
+      required: true
+  - type: textarea
+    id: results
+    attributes:
+      label: 预期与实际结果 / Expected and actual results
+    validations:
+      required: true
+  - type: input
+    id: site
+    attributes:
+      label: 公开网站域名（可选） / Public domain (optional)
+      placeholder: example.com
+    validations:
+      required: false
+  - type: textarea
+    id: details
+    attributes:
+      label: 截图或检查链接报告（可选） / Screenshot or Inspect link report (optional)
+      description: 仅附脱敏后的相关片段。 / Include only relevant, redacted excerpts.
+    validations:
+      required: false
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: 公开前检查 / Check before posting
+      options:
+        - label: 我已移除敏感信息。 / I have removed sensitive information.
+          required: true
